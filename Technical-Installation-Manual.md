@@ -3,7 +3,9 @@
 ![Technical Installation Manual-03](https://user-images.githubusercontent.com/92906455/181628401-a521060a-a6c8-4f9d-89d6-58e95852d731.jpg)
 ![Technical Installation Manual-04](https://user-images.githubusercontent.com/92906455/181628406-955d8f6d-c3ea-4f3c-a3b0-bb087982755a.jpg)
 ![Technical Installation Manual-05](https://user-images.githubusercontent.com/92906455/181628408-3c3e5b81-4e3f-426a-b70e-f4c02debf996.jpg)
-![Technical Installation Manual-06](https://user-images.githubusercontent.com/92906455/181628411-9cebd749-1089-4a05-b853-9bc932e27f09.jpg)
+![Technical Installation Manual-06](https://user-images.g
+[Technical Installation Manual.pdf](https://github.com/COS301-SE-2022/CryptoHub/files/9213902/Technical.Installation.Manual.pdf)
+ithubusercontent.com/92906455/181628411-9cebd749-1089-4a05-b853-9bc932e27f09.jpg)
 ![Technical Installation Manual-07](https://user-images.githubusercontent.com/92906455/181628415-a6dcc403-6f98-48de-ba65-060466d93f14.jpg)
 ![Technical Installation Manual-08](https://user-images.githubusercontent.com/92906455/181628419-26f44f35-8dd6-420e-9404-03e1c892e4c8.jpg)
 ![Technical Installation Manual-09](https://user-images.githubusercontent.com/92906455/181628421-9d36b2c8-212e-4e58-a30b-dfba939d2657.jpg)
